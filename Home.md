@@ -4,11 +4,11 @@
 
 - Small logs (can sit on them)
 
-### Fixed: 
+## Fixed: 
 
 - Create mechanical crafter recipes for smore items
 - Weird arms pos when holding marshmallow stick items
 
-### Changes:
+## Changes:
 
  - Increased "isNearRoastingSpot" to 2.5 blocks
