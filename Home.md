@@ -4,6 +4,7 @@
 
 - Small logs (can sit on them)
 - Campsites (forest, taiga/dark forest, crimson forest)
+- Scorched marshmallow (level 4 cooked stage)
 
 ## Fixed: 
 
