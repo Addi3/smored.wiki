@@ -12,3 +12,4 @@
 ## Changes:
 
  - Increased "isNearRoastingSpot" to 2.5 blocks
+ - Marshmallow Stick items are now 2D in the inventory, and 3D in the hand
